@@ -18,6 +18,6 @@ Note : you must [install Filebeat](https://github.com/dd00f/ibm-b2b-monitoring/w
 
 You may manually configure Filebeat to pull the logs from your B2B Integrator installation.
 
-To manually configure Filebeat to monitor the B2Bi logs, download the [B2Bi prospector](https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/b2bimon/prospector-b2bi.yml.txt) to your Filebeat configuration folder and substitute the B2BI_DIR string to match the path of your B2Bi installation.
+To do so, download the [B2Bi prospector](https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/b2bimon/prospector-b2bi.yml.txt) to your Filebeat configuration folder and substitute the B2BI_DIR string to match the path of your B2Bi installation.
 
 Once installed, you will need to restart the Filebeat service.
