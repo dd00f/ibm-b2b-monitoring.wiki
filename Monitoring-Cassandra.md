@@ -16,7 +16,7 @@ Example
 
 Note : you must [install Filebeat](https://github.com/dd00f/ibm-b2b-monitoring/wiki/Installing-Filebeat) before proceeding.
 
-You may manually configure Filebeat to pull the logs from your B2B Integrator installation.
+You may manually configure Filebeat to pull the logs from your Cassandra installation.
 
 To do so, download the [Cassandra prospector](https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/cassandra/prospector-cassandra.yml.txt) to your Filebeat configuration folder and substitute the CASSANDRA_DIR string to match the path of your Cassandra installation.
 
