@@ -10,7 +10,7 @@ Substitute (PATH_TO_GM) with the path to your Global Mailbox liberty server.
 
 Example
 
-    wget -O - https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/b2bimon/install-b2bi-monitoring.sh | bash -s /home/myuser/gm/wlp
+    wget -O - https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/gm/install-gm-monitoring.sh | bash -s /home/myuser/gm/wlp
 
 # Manual installation
 
