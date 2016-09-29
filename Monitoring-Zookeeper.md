@@ -10,7 +10,7 @@ Substitute (PATH_TO_ZK) with the path to your Zookeeper installation.
 
 Example
 
-    wget -O - https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/zookeeper/install-zookeeper-monitoring.sh | bash -s (PATH_TO_ZK) /home/myuser/zookeeper
+    wget -O - https://raw.githubusercontent.com/dd00f/ibm-b2b-monitoring/master/com.ibm.b2b.monitoring/src/site/repository/zookeeper/install-zookeeper-monitoring.sh | bash -s /home/myuser/zookeeper
 
 # Manual installation
 
